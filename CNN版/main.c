@@ -216,7 +216,8 @@ void Help(){//进入帮助
     system("pause");
 }
 
-int main(){
+int main(int argc, char *argv[]){
+    if(argc > 8 && strcmp(argv[1], "--aiw") == 0) return AiWorkerMain(argc, argv);
     system("chcp 65001 > nul");//防乱码
     system("color 70");//改背景为白色
     while (1) {

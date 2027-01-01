@@ -1,5 +1,5 @@
 CC = gcc
-CFLAGS = -std=c99 -Wall -Wextra -O2
+CFLAGS = -std=c99 -Wall -Wextra -O3
 HEADERS = ai.h board.h game.h main.h
 SRC = main.c board.c game.c ai.c
 ifeq ($(OS),Windows_NT)

@@ -32,5 +32,6 @@ int AiGenerateMoves(AiMove moves[ai_max_moves], int player, int forbid);
 double AiNow();
 int AiThink(int player, int forbid, double seconds, AiResult *result);
 int AiParallelThink(int player, int forbid, double seconds, AiResult *result);
+int AiWorkerMain(int argc, char **argv);
 
 #endif
